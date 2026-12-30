@@ -4,7 +4,7 @@ I build learning tools that help people decide when to trust an AI assistant.
 
 When I ran a grocery store in Sweden, I led a team of more than 40 people. I made a short course on handling customer complaints. The most useful part came later, when we could talk through a real conversation and ask what we would try next time.
 
-My work today draws on that experience and my master’s degree in education. I like to start with a decision someone has to make. When an assistant gives you a convincing answer, what would you check before acting on it?
+My work today draws on that experience and my Master of Science (60 ECTS) in education. I am now studying for a Master of Science (60 ECTS) in business administration. I like to start with a decision someone has to make. When an assistant gives you a convincing answer, what would you check before acting on it?
 
 ## Try a 20-minute workshop
 
@@ -31,3 +31,7 @@ A draft support reply claims that training cut repeat contacts by 20%. Find the 
 | [OpenAI Model Picker](https://github.com/davidadamjeff/openai-model-picker) | Pick the right OpenAI model and reasoning effort by task quality, benchmarks, and cost. |
 
 I used ChatGPT/Codex, Claude (Code), and Gemini (Antigravity) to build these projects. Each README explains how to try the tool and what you still need to check yourself.
+
+## Contact
+
+The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/davidadamjeff/).
