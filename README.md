@@ -33,6 +33,6 @@ A draft support reply claims that training cut repeat contacts by 20%. Find the 
 
 I used ChatGPT/Codex, Claude (Code), and Gemini (Antigravity) to build these projects. Each README explains how to try the tool and what you still need to check yourself.
 
-## Contact
+## More & Contact
 
-The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/davidadamjeff/).
+See my web projects and community initiatives at [davidadamjeff.se](https://davidadamjeff.se/), or reach me on [LinkedIn](https://www.linkedin.com/in/davidadamjeff/).
