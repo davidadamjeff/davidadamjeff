@@ -21,7 +21,7 @@ A draft support reply claims that training cut repeat contacts by 20%. Find the 
 | [Academic Examiner](https://github.com/davidadamjeff/academic-examiner) | How would you revise a conclusion that goes beyond what your interviews can show? |
 | [Canvas LMS integration](https://github.com/davidadamjeff/canvas-chatgpt-connection) | Which deadline needs attention, and where can you confirm it in Canvas? |
 
-## Other Practical AI Tools
+## Other Practical Tools
 
 | Tool | What it solves |
 | --- | --- |
@@ -29,6 +29,7 @@ A draft support reply claims that training cut repeat contacts by 20%. Find the 
 | [epub2md](https://github.com/davidadamjeff/epub2md) | Convert EPUB books to LLM-ready Markdown while keeping printed page numbers (`[p. N]`) and real tables. |
 | [macOS iMessage & SMS Exporter](https://github.com/davidadamjeff/macos-imessage-sms-exporter) | Local, read-only CLI and skill for exporting focused macOS Messages conversations. |
 | [OpenAI Model Picker](https://github.com/davidadamjeff/openai-model-picker) | Pick the right OpenAI model and reasoning effort by task quality, benchmarks, and cost. |
+| [Subtitles to Chromecast](https://github.com/davidadamjeff/subtitles-to-chromecast) | Play local videos on a Chromecast with their subtitles, from a Mac or VLC, with no re-encoding. |
 
 I used ChatGPT/Codex, Claude (Code), and Gemini (Antigravity) to build these projects. Each README explains how to try the tool and what you still need to check yourself.
 
